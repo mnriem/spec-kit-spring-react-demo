@@ -20,7 +20,7 @@ uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
 This was run in the project directory:
 
 ```bash
-specify init . --ai copilot
+specify init . --integration copilot --script sh
 ```
 
 This scaffolded the spec-kit structure and installed the Copilot custom agents.
@@ -47,6 +47,7 @@ The agents available are:
 | `speckit.tasks` | Generate a dependency-ordered task list |
 | `speckit.checklist` | Produce a custom quality checklist |
 | `speckit.implement` | Execute tasks from `tasks.md` |
+| `speckit.converge` | Assess the codebase and append remaining work as tasks |
 | `speckit.taskstoissues` | Convert tasks into GitHub Issues |
 
 ---
