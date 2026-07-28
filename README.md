@@ -20,7 +20,7 @@ uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
 This was run in the project directory:
 
 ```bash
-specify init . --ai copilot
+specify init . --integration copilot
 ```
 
 This scaffolded the spec-kit structure and installed the Copilot custom agents.
